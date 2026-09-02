@@ -1,0 +1,8 @@
+{
+  "name": "Aegis: Digital Bodyguard Generator",
+  "description": "Generate a customized system prompt for a personal AI digital bodyguard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
